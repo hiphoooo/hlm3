@@ -1,0 +1,25 @@
+apiVersion: v1
+entries:
+  first:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-11-19T16:54:14.6556936+05:30"
+    description: A Helm chart for Kubernetes
+    digest: 31ed4a824a2bf22c13a5531e76b2cd5fd432b30afcc16b4cfc0a3fe7cbeb3b2d
+    name: first
+    type: application
+    urls:
+    - https://hiphoooo.github.io/hlm3/first-0.1.0.tgz
+    version: 0.1.0
+  second:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-11-19T16:54:14.6572765+05:30"
+    description: A Helm chart for Kubernetes
+    digest: 633b8bcd6ff4089dfc55c679eb0ea9a3d2d64a7bf13c61a984c2d28f301a1891
+    name: second
+    type: application
+    urls:
+    - https://hiphoooo.github.io/hlm3/second-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-11-19T16:54:14.6535503+05:30"
